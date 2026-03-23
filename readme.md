@@ -5,7 +5,7 @@ Topology project in Cisco Packet Tracer implementing a scalable network structur
 ## Technologies and Protocols
 ### Networking
 
-Network Architecture designed and implemented a hierarchical network topology featuring Layer 3 Switching and Layer 2 Acces switching.
+Network Architecture designed and implemented a hierarchical network topology featuring Layer 3 Switching and Layer 2 Access switching.
 
 ### VLAN & Inter-VLAN Routing
 
@@ -13,7 +13,7 @@ Segmented network traffic into distinct VLANs for Data, Management and Voice uti
 
 ### Security
 
-Secured remote management acces using SSH v2 with local authentication, encrypted system password encryption and restricted console acces.
+Secured remote management access using SSH v2 with local authentication, encrypted system password and restricted console acces.
 
 ### Architecture
 <img src = "assets/1st building.png">
