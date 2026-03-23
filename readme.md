@@ -13,7 +13,7 @@ Segmented network traffic into distinct VLANs for Data, Management and Voice uti
 
 ### Security
 
-Secured remote management access using SSH v2 with local authentication, encrypted system password and restricted console acces.
+Secured remote management access using SSH v2 with local authentication, encrypted system passwords and restricted console acces.
 
 ### Architecture
 <img src = "assets/1st building.png">
